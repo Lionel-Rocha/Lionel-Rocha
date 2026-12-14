@@ -62,7 +62,7 @@
 
 <div id="learning" align="center">
   
-[![Learning](https://skillicons.dev/icons?i=java,angular&theme=light&perline=5)](https://skillicons.dev)
+[![Learning](https://skillicons.dev/icons?i=java,spring,angular,aws&theme=light&perline=5)](https://skillicons.dev)
 
 
 </div>
